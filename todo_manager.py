@@ -190,7 +190,7 @@ def save_tasks(filename, tasks):
     return len(tasks)
 """
 PART 3: TASK OPERATIONS, SEARCH & NESTED LOOPS TABLE
-Student Name: Avanish Kar (Group 12)
+Student Name: Avanish Kumar (Group 12)
 File: part3_avanish.py
 """
 
